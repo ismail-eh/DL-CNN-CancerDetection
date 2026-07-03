@@ -1,0 +1,13 @@
+# ===== 1. Activer l'environnement virtuel
+cd DL-CNN-CancerDetection
+venv\Scripts\activate
+
+
+
+# ===== 2. Démarrer l'application
+python app_flask.py
+
+
+
+# ===== 3. Access l'Application
++ URL : http://localhost:5000
